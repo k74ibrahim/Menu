@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111713" />
+  <title>لمة | المينو الرقمي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="ambient"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="لمة الرئيسية">
+      <span class="brand-mark">ل<span>مّ</span></span>
+      <span class="brand-copy"><strong>لمة</strong><small>استمتع بطعم اللحظة</small></span>
+    </a>
+
+    <button class="icon-btn search-toggle" type="button" aria-label="البحث">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO</p>
+        <h1>اختار مذاقك <span>المفضل</span></h1>
+        <p class="hero-text">مشروبات طازجة، وجبات شهيّة وحلويات ساحرة تصنع لحظتك.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="glass glass-one"><i></i></div>
+        <div class="glass glass-two"><i></i></div>
+        <div class="leaf leaf-one"></div>
+        <div class="leaf leaf-two"></div>
+      </div>
+    </section>
+
+    <section class="menu-shell">
+      <div class="search-row" id="searchRow">
+        <label class="search-box">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
+          <input id="searchInput" type="search" placeholder="ابحث عن طلبك..." autocomplete="off" />
+        </label>
+        <button class="search-close" type="button" aria-label="إغلاق البحث">&times;</button>
+      </div>
+
+      <nav class="category-nav" id="categoryNav" aria-label="تصنيفات المينو"></nav>
+
+      <div class="menu-heading">
+        <div>
+          <p class="section-kicker">اختياراتنا</p>
+          <h2 id="sectionTitle">كل الأصناف</h2>
+        </div>
+        <span class="item-count" id="itemCount"></span>
+      </div>
+
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="التنقل الأساسي">
+    <button class="bottom-link active" type="button" data-action="home">
+      <svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5.5 9.5V21h13V9.5"/><path d="M9 21v-7h6v7"/></svg>
+      <span>الرئيسية</span>
+    </button>
+    <button class="bottom-link" type="button" data-action="favorites">
+      <svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z"/></svg>
+      <span>المفضلة</span>
+    </button>
+    <button class="bottom-link cart-link" type="button" data-action="cart">
+      <span class="cart-badge" id="cartBadge">0</span>
+      <svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 12.3a2 2 0 0 0 2 1.7h7.8a2 2 0 0 0 2-1.7L21 7H6"/><circle cx="10" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></svg>
+      <span>الطلب</span>
+    </button>
+  </nav>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-backdrop" data-close-cart></div>
+    <div class="drawer-panel">
+      <header class="drawer-header">
+        <div><p class="section-kicker">طلبك</p><h2>سلة المذاقات</h2></div>
+        <button class="close-btn" type="button" data-close-cart aria-label="إغلاق">&times;</button>
+      </header>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer">
+        <div class="total-row"><span>الإجمالي</span><strong><span id="cartTotal">0</span> ج.م</strong></div>
+        <button class="checkout-btn" id="checkoutBtn" type="button">إكمال الطلب</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="modal" id="checkoutModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <button class="close-btn modal-close" type="button" data-close-modal aria-label="إغلاق">&times;</button>
+      <div class="success-mark">✓</div>
+      <p class="section-kicker">لحظاتك تصنعها أنت</p>
+      <h2>تأكيد الطلب</h2>
+      <div class="order-fields">
+        <label><span>الاسم</span><input id="customerName" type="text" placeholder="اسمك" /></label>
+        <label><span>رقم الطاولة</span><input id="tableNumber" type="text" inputmode="numeric" placeholder="مثال: 12" /></label>
+      </div>
+      <button class="checkout-btn" id="confirmOrderBtn" type="button">تأكيد الطلب</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="./menu.js"></script>
+</body>
+</html>
