@@ -8,7 +8,7 @@ const menuItems = [
   { id: 7, name: "موهيتو فليفر", category: "كوكتيل صودا", price: 70, icon: "🧊", desc: "نكهات موسمية فريش ومنعشة", visual: "linear-gradient(135deg,#8ba7a4,#e2d6af)" },
   { id: 8, name: "صن شاين", category: "كوكتيل صودا", price: 60, icon: "🍹", desc: "مانجو، برتقال ومزيج حامض حلو", visual: "linear-gradient(135deg,#daa859,#f1d99d)" },
   { id: 9, name: "بلو هاواي", category: "كوكتيل صودا", price: 70, icon: "🧉", desc: "نكهة استوائية باردة ومميزة", visual: "linear-gradient(135deg,#5d91ad,#b7d6df)" },
-  { id: 10, name: "سوبر لمة", category: "عصير كريمي", price: 120, icon: "🧋", desc: "أكثر العصائر طلباً بمكونات متنوعة", visual: "linear-gradient(135deg,#a06d48,#dfc09b)" },
+  { id: 10, name: "سوبر LamMA", category: "عصير كريمي", price: 120, icon: "🧋", desc: "أكثر العصائر طلباً بمكونات متنوعة", visual: "linear-gradient(135deg,#a06d48,#dfc09b)" },
   { id: 11, name: "VIP ليمون", category: "عصير كريمي", price: 110, icon: "🍋", desc: "موز، كيوي، موز بارد بنكهة ليمون", visual: "linear-gradient(135deg,#b4b46b,#e3df9f)" },
   { id: 12, name: "فلوريدا", category: "عصير كريمي", price: 85, icon: "🍊", desc: "مانجا، فراولة، جوافة ومنعش", visual: "linear-gradient(135deg,#cf8161,#efc49f)" },
   { id: 13, name: "براديس", category: "عصير كريمي", price: 105, icon: "🥤", desc: "مانجا، أناناس وكريم", visual: "linear-gradient(135deg,#c89a61,#efdaa6)" },
@@ -16,11 +16,11 @@ const menuItems = [
   { id: 15, name: "وافل نوتيلا أوريو", category: "حلويات", price: 75, icon: "🍫", desc: "نوتيلا وغوريه أوريو وكيك", visual: "linear-gradient(135deg,#5f4a40,#b9a58e)" },
   { id: 16, name: "وافل بستاشيو", category: "حلويات", price: 75, icon: "🥞", desc: "كريمة فاخرة وبستاشيو متوازن", visual: "linear-gradient(135deg,#8d9668,#d1cba1)" },
   { id: 17, name: "مولتن كيك", category: "حلويات", price: 90, icon: "🍰", desc: "كيكة شوكولاتة ساخنة بكريمة دافئة", visual: "linear-gradient(135deg,#60483c,#c6a58e)" },
-  { id: 18, name: "أم علي لمة", category: "حلويات", price: 60, icon: "🍮", desc: "قوام كريمي ومكسرات محمصة", visual: "linear-gradient(135deg,#b99b76,#eddcbf)" },
+  { id: 18, name: "أم علي LamMA", category: "حلويات", price: 60, icon: "🍮", desc: "قوام كريمي ومكسرات محمصة", visual: "linear-gradient(135deg,#b99b76,#eddcbf)" },
   { id: 19, name: "مكرونة بشاميل", category: "طواجن", price: 130, icon: "🍲", desc: "مكرونة محمرة كريمية بصلصة بشاميل", visual: "linear-gradient(135deg,#bd7d50,#edc99a)" },
   { id: 20, name: "وجبة حريش تشكي", category: "دواجن", price: 150, icon: "🍗", desc: "فراخ مشوية وتشيكن وخضار طازجة", visual: "linear-gradient(135deg,#a86740,#dfad78)" },
   { id: 21, name: "برجر فرايد تشكين", category: "برجر", price: 125, icon: "🍔", desc: "دجاج مقرمش وخضار وجبن وصوص", visual: "linear-gradient(135deg,#b87943,#edc18d)" },
-  { id: 22, name: "برجر لمة الفاخر", category: "برجر", price: 170, icon: "🍔", desc: "لحم مشوي وجبن وخضار وصوص مميز", visual: "linear-gradient(135deg,#80533b,#d0a078)" },
+  { id: 22, name: "برجر LamMA الفاخر", category: "برجر", price: 170, icon: "🍔", desc: "لحم مشوي وجبن وخضار وصوص مميز", visual: "linear-gradient(135deg,#80533b,#d0a078)" },
   { id: 23, name: "تشكن كرسبي", category: "دواجن", price: 175, icon: "🍗", desc: "دجاج مقرمش وخضار وصوص مميّز", visual: "linear-gradient(135deg,#bd8148,#edc58c)" },
   { id: 24, name: "كلاسيك برجر", category: "برجر", price: 130, icon: "🍔", desc: "لحم مشوي، جبن وخضار طازجة", visual: "linear-gradient(135deg,#9a6943,#dcb48c)" }
 ];
